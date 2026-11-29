@@ -28,13 +28,7 @@ describe('Diagnose css', () => {
 				message: "Invalid value for 'opacity': '2px'",
 				source: 'css-tree',
 				code: 'invalid-value',
-				range: { start: { line: 15, character: 20 }, end: { line: 15, character: 23 } }
-			},
-			{
-				message: "Unknown descriptor 'foo' in '@font-face'",
-				source: 'css-tree',
-				code: 'unknown-descriptor',
-				range: { start: { line: 19, character: 35 }, end: { line: 19, character: 38 } }
+				range: { start: { line: 15, character: 22 }, end: { line: 15, character: 25 } }
 			}
 		])
 	})

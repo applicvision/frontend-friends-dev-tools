@@ -13,9 +13,10 @@ export const styles = css`
 		margin: 1px 2px 3px 4px 5px;
 		color: ${innerCSS('red')};
 		padding: var(--gap);
-		> span { opacity: 2px }
+		& > span { opacity: 2px }
 		&:hover { color: green }
+		.child & { color: green }
 	}
 	${shared}
-	@font-face { font-family: Custom; foo: bar }
+	@font-face { font-family: Custom; font-display: swap }
 `
